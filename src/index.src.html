@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>THE ADDRESS</title>
+<meta name="claude:search" content="THE ADDRESS is a first-person psychological horror game in the look of a late-1990s PlayStation game. You sit in a teenager's bedroom at night in 2003, browse a fictional picture archive called FOUNDYOU.NET, and watch the room change. Low-poly 3D, five chapters, three endings, keyboard, mouse and touch controls, plus a VR mode with hand-push movement on headset browsers. All horror effects are simulated.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>/*FONT*/
+/*STYLE*/</style></head><body>
+<div id="game" class="menu">
+<canvas id="gl" tabindex="0" aria-label="The bedroom"></canvas>
+<div id="dot"></div><div id="chap"></div>
+<div id="words"><p id="label"></p><p id="say" aria-live="polite"></p><p id="cap"></p></div>
+<button class="tb" id="bPause">Pause</button><button class="tb" id="bUse">Use</button><button class="tb" id="bSit">Stand</button><div id="stick"><i></i></div>
+<div id="wled"></div>
+<div id="pc">
+  <div id="web"><div class="title"><span>FOUNDYOU.NET - Wayfarer 5</span></div>
+  <div class="tools"><button data-act="back">Back</button><button data-act="home">Home</button><b id="url"></b></div>
+  <div id="body"><div id="mast"><h1>FOUNDYOU.NET</h1><p>Lost pictures, looked after since 1997</p></div><nav id="nav"></nav><div id="main"></div></div>
+  <div id="status">Done</div></div>
+  <div id="desk" hidden><canvas width="320" height="240"></canvas><div class="ico" style="top:14px"><i></i>My Room</div><div class="ico" style="top:80px"><i></i>school essay</div><div class="win"><div class="title"><span>FOUNDYOU.NET</span></div><p id="dmsg">Connection lost. Looking for you.</p></div><div class="bar2"><b>Start</b><span id="dclock">23:41</span></div></div>
+  <div id="pop" hidden><div class="title" style="display:flex;padding:4px 8px"><span>Message from sender</span></div><div><canvas width="60" height="72"></canvas><p></p></div><button>OK</button></div>
+  <canvas id="flood" width="320" height="240"></canvas><canvas id="off" width="320" height="240" hidden></canvas><div id="freeze"></div>
+</div>
+<div id="pcbar"><button class="tb" id="bPower">Monitor off</button><button class="tb" id="bLean">Lean back</button></div>
+<div id="black"></div>
+<section class="scr" id="title"><h1 class="sr">THE ADDRESS</h1><canvas id="logo" width="240" height="120" aria-hidden="true"></canvas>
+  <div class="opts" id="tOpts"><button id="bNew">New game</button><button id="bCont" hidden>Continue</button><button id="bVR" hidden>Enter VR</button><button id="bSet">Settings</button><button id="bFull">Fullscreen</button></div>
+  <p id="found" class="note"></p><p id="vrnote" class="note" hidden>In VR you move by pushing off the floor and furniture with your hands. Clear some space around you first.</p>
+  <p class="note">Everything the website seems to know is invented. The game never uses your location, camera, microphone or files. The camera light and all messages are simulated. Contains disturbing faces and a few sudden moments. Headphones suit it.</p></section>
+<section class="scr" id="pause" hidden><h2>Paused</h2><p id="goal"></p><div class="opts"><button id="bRes">Resume</button><button id="bSet2">Settings</button><button id="bFull2">Fullscreen</button><button id="bVR2" hidden>Enter VR</button><button id="bRe">Restart this chapter</button><button id="bQuit">Quit to title</button></div>
+  <dl class="keys" id="keys"></dl><p class="note">All of this is a simulation. Your real camera, location and files are never touched.</p></section>
+<section class="scr" id="settings" hidden><h2>Settings</h2>
+  <label for="sVol">Sound volume<input id="sVol" type="range" min="0" max="1" step=".05"></label><label for="sBri">Brightness<input id="sBri" type="range" min=".7" max="2" step=".05"></label><label for="sFx">Screen effects<input id="sFx" type="range" min="0" max="1" step=".05"></label><label for="sSen">Look speed<input id="sSen" type="range" min=".3" max="2.5" step=".1"></label>
+  <label for="sCap">Sound captions<input id="sCap" type="checkbox"></label><label for="sCalm">Reduce flashing and sudden images<input id="sCalm" type="checkbox"></label><label for="sEdge">VR: darken edges while moving<input id="sEdge" type="checkbox"></label><div class="opts" style="margin-top:14px"><button id="bBack">Back</button></div></section>
+<section class="scr" id="end" hidden><canvas id="endpic" width="320" height="240"></canvas><h2 id="endT"></h2><p id="endD"></p><div class="opts"><button id="bAgain">Play again</button><button id="bCh5">Replay the last chapter</button><button id="bTitle">Title screen</button></div></section>
+</div>
+<script>
+/*SCRIPT*/
+</script></body></html>
